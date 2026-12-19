@@ -1,0 +1,351 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+		067DE9791B1E29C9E4A93C53 = {
+			isa = PBXBuildFile;
+			productRef = CCDD97A16326B40F81AFD830;
+		};
+		17089704BF5954E6B87ED25A = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		1F4E3D13C2320EDA50221924 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92E165A9035A603BE73D2E62,
+				E1D3BBA94590957B0374D6E9,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		258B9DF719A06899C34E5117 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Frameworks/ALPRSDK;
+		};
+		2847E0DD8ACA6F549427663C = {
+			isa = PBXBuildFile;
+			fileRef = B4DB6BA865E4DFF5D8AADED8;
+		};
+		285BB1C1430063331E9F5DD0 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB249DB9D0FF833647E29581,
+				42E0C459102BD6DB9AB7F080,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29F74074041781CE1DA7E635 = {
+			isa = PBXBuildFile;
+			fileRef = CE8B09DCAB2D74DC9A301755;
+		};
+		2F79F0DC4DF1751C8885090B = {
+			isa = PBXBuildFile;
+			fileRef = AEA0BFD7BCE85AB91BF35F56;
+		};
+		354589B28580510B6EC24620 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F22D2FFCC45240A8FF5EBE4A,
+				FE4F802C632EAD717BA35062,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		424153ED3CD079DB4DB459AF = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				067DE9791B1E29C9E4A93C53,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42E0C459102BD6DB9AB7F080 = {
+			isa = PBXBuildFile;
+			fileRef = C4E20EF02F1B667279D05450;
+		};
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2650;
+			};
+			buildConfigurationList = 1F4E3D13C2320EDA50221924;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3435DDA2687639586BF0B70,
+			);
+			packageReferences = (
+				258B9DF719A06899C34E5117,
+			);
+		};
+		4B8EE8455A493679AD36EEA6 = {
+			isa = PBXBuildFile;
+			fileRef = A3B25A244066483AC2144680;
+		};
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				82CF2A43A7100F086D7FCFDD,
+				547D009064F7C3F13BEF3460,
+			);
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 = {
+			isa = PBXGroup;
+			children = (
+				84337AD8D27FCD69AF2C4FC2,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		55D24922CB30CED0D464A49A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LiveView.swift;
+			sourceTree = "<group>";
+		};
+		64C87D9943FB778D6978EC63 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ALPRStore.swift;
+			sourceTree = "<group>";
+		};
+		66540D1ABE8AEC70A2624586 = {
+			isa = PBXBuildFile;
+			fileRef = A60137A6A02442F7BDBF0ACE;
+		};
+		7A70D71C385290AF96BF1031 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC855A1F56C121ECA45A522F,
+				2F79F0DC4DF1751C8885090B,
+				4B8EE8455A493679AD36EEA6,
+				29F74074041781CE1DA7E635,
+				F3D3BD801F993A29B340B495,
+				C5D80933699589ED676CA53B,
+				A441A474544E6B5E0EF1BD83,
+				2847E0DD8ACA6F549427663C,
+				85D3D904B3E4CF11EF0A3042,
+				66540D1ABE8AEC70A2624586,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7B135D1ED2E3AAA4A159CA23 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SettingsView.swift;
+			sourceTree = "<group>";
+		};
+		82CF2A43A7100F086D7FCFDD = {
+			isa = PBXGroup;
+			children = (
+				E168943A019C7546343D8D21,
+				AEA0BFD7BCE85AB91BF35F56,
+				A3B25A244066483AC2144680,
+				CE8B09DCAB2D74DC9A301755,
+				55D24922CB30CED0D464A49A,
+				B17F29A41D55191D0FF63CF1,
+				64C87D9943FB778D6978EC63,
+				B4DB6BA865E4DFF5D8AADED8,
+				7B135D1ED2E3AAA4A159CA23,
+				A60137A6A02442F7BDBF0ACE,
+				93FE83C6D4F6B073FBE750AE,
+				17089704BF5954E6B87ED25A,
+				C4E20EF02F1B667279D05450,
+			);
+			path = ALPRDemo;
+			sourceTree = "<group>";
+		};
+		84337AD8D27FCD69AF2C4FC2 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			path = ALPRDemo.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		85D3D904B3E4CF11EF0A3042 = {
+			isa = PBXBuildFile;
+			fileRef = 7B135D1ED2E3AAA4A159CA23;
+		};
+		92E165A9035A603BE73D2E62 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			};
+		};
+		93FE83C6D4F6B073FBE750AE = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		A3B25A244066483AC2144680 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = HomeView.swift;
+			sourceTree = "<group>";
+		};
+		A441A474544E6B5E0EF1BD83 = {
+			isa = PBXBuildFile;
+			fileRef = 64C87D9943FB778D6978EC63;
+		};
+		A60137A6A02442F7BDBF0ACE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = QuickstartView.swift;
+			sourceTree = "<group>";
+		};
+		AEA0BFD7BCE85AB91BF35F56 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Brand.swift;
+			sourceTree = "<group>";
+		};
+		B17F29A41D55191D0FF63CF1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Details.swift;
+			sourceTree = "<group>";
+		};
+		B4DB6BA865E4DFF5D8AADED8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppSettings.swift;
+			sourceTree = "<group>";
+		};
+		C4E20EF02F1B667279D05450 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Licenses.plist;
+			sourceTree = "<group>";
+		};
+		C5D80933699589ED676CA53B = {
+			isa = PBXBuildFile;
+			fileRef = B17F29A41D55191D0FF63CF1;
+		};
+		CC855A1F56C121ECA45A522F = {
+			isa = PBXBuildFile;
+			fileRef = E168943A019C7546343D8D21;
+		};
+		CCDD97A16326B40F81AFD830 = {
+			isa = XCSwiftPackageProductDependency;
+			package = 258B9DF719A06899C34E5117;
+			productName = ALPRSDK;
+		};
+		CE8B09DCAB2D74DC9A301755 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ResultView.swift;
+			sourceTree = "<group>";
+		};
+		DB249DB9D0FF833647E29581 = {
+			isa = PBXBuildFile;
+			fileRef = 93FE83C6D4F6B073FBE750AE;
+		};
+		E168943A019C7546343D8D21 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ALPRDemoApp.swift;
+			sourceTree = "<group>";
+		};
+		E1D3BBA94590957B0374D6E9 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			};
+		};
+		E3435DDA2687639586BF0B70 = {
+			isa = PBXNativeTarget;
+			name = ALPRDemo;
+			productName = ALPRDemo;
+			productReference = 84337AD8D27FCD69AF2C4FC2;
+			productType = com.apple.product-type.application;
+			buildConfigurationList = 354589B28580510B6EC24620;
+			buildPhases = (
+				7A70D71C385290AF96BF1031,
+				424153ED3CD079DB4DB459AF,
+				285BB1C1430063331E9F5DD0,
+			);
+			buildRules = ();
+			dependencies = ();
+			packageProductDependencies = (
+				CCDD97A16326B40F81AFD830,
+			);
+		};
+		F22D2FFCC45240A8FF5EBE4A = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 6G7RACBX72;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ALPRDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.qazsmartvision.alpr.demo.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+		};
+		F3D3BD801F993A29B340B495 = {
+			isa = PBXBuildFile;
+			fileRef = 55D24922CB30CED0D464A49A;
+		};
+		FE4F802C632EAD717BA35062 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 6G7RACBX72;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ALPRDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.qazsmartvision.alpr.demo.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				ONLY_ACTIVE_ARCH = NO;
+			};
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}
