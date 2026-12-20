@@ -23,7 +23,7 @@ sample app, **Vehicle Recognition Demo** (`ALPRDemo.xcodeproj`). Point the camer
 the vehicles and plates the SDK finds.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/videos/ios-preview.gif" width="640" alt="iOS demo detecting vehicles and reading license plates in highway traffic"><br>
+  <img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/9900ad1aa661f11d4927cb2d4149ef09fbe0dd7c/docs/videos/ios-preview.gif" width="640" alt="Live Camera mode detecting vehicles and reading license plates in highway traffic"><br>
   <em>Recorded in the sample app’s Live Camera mode.</em>
 </p>
 
