@@ -23,15 +23,15 @@ sample app, **Vehicle Recognition Demo** (`ALPRDemo.xcodeproj`). Point the camer
 the vehicles and plates the SDK finds.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/9900ad1aa661f11d4927cb2d4149ef09fbe0dd7c/docs/videos/ios-preview.gif" width="640" alt="Live Camera mode detecting vehicles and reading license plates in highway traffic"><br>
+  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/live-camera.gif"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/9900ad1aa661f11d4927cb2d4149ef09fbe0dd7c/docs/videos/ios-preview.gif" width="640" alt="Live Camera mode detecting vehicles and reading license plates in highway traffic"></a><br>
   <em>Recorded in the sample app’s Live Camera mode.</em>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-home.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-home.png" width="24%" alt="ALPR Demo home screen with live camera and gallery options"></a>
-  <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-gallery.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-gallery.png" width="24%" alt="Gallery result showing three vehicles and plate 7497"></a>
-  <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-settings.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-settings.png" width="24%" alt="Vehicle and plate settings with confidence thresholds"></a>
-  <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-quickstart.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-quickstart.png" width="24%" alt="Quickstart guide with Swift integration code"></a><br>
+  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/home.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/home.png" width="24%" alt="ALPR Demo home screen with live camera and gallery options"></a>
+  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/gallery.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/gallery.png" width="24%" alt="Gallery result showing three vehicles and plate 7497"></a>
+  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/settings.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/settings.png" width="24%" alt="Vehicle and plate settings with confidence thresholds"></a>
+  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/quickstart.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/quickstart.png" width="24%" alt="Quickstart guide with Swift integration code"></a><br>
   <em>The sample app’s Home, Gallery, Settings, and Quickstart screens.</em>
 </p>
 
