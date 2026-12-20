@@ -27,13 +27,12 @@ the vehicles and plates the SDK finds.
   <em>Recorded in the sample app’s Live Camera mode.</em>
 </p>
 
-The sample apps share the same interface. In the gallery example below, the app detects three vehicles and reads one license plate.
-
 <p align="center">
   <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-home.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-home.png" width="24%" alt="ALPR Demo home screen with live camera and gallery options"></a>
   <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-gallery.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-gallery.png" width="24%" alt="Gallery result showing three vehicles and plate 7497"></a>
   <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-settings.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-settings.png" width="24%" alt="Vehicle and plate settings with confidence thresholds"></a>
-  <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-quickstart.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-quickstart.png" width="24%" alt="Quickstart guide with Swift integration code"></a>
+  <a href="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-quickstart.png"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/91f0c14d40bf54bc3733f134b49e3fbed6494c8a/docs/screenshots/ios-quickstart.png" width="24%" alt="Quickstart guide with Swift integration code"></a><br>
+  <em>The sample app’s Home, Gallery, Settings, and Quickstart screens.</em>
 </p>
 
 ## Requirements
