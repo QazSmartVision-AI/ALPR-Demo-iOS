@@ -12,22 +12,9 @@ Everything runs on the device, with no network connection.
 ![Swift](https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white)
 ![On-device](https://img.shields.io/badge/runs-100%25%20on--device-success)
 
-[SDK highlights](#sdk-highlights) · [Sample app](#sample-app) · [Requirements](#requirements) · [Build and run](#build-and-run) · [Using the SDK](#using-the-sdk-in-the-demo) · [Licenses](#licenses)
+[Sample app](#sample-app) · [Requirements](#requirements) · [Build and run](#build-and-run) · [Using the SDK](#using-the-sdk-in-the-demo) · [Licenses](#licenses)
 
 </div>
-
-## SDK highlights
-
-- 🚗 **Vehicles and plates.** Finds the vehicles and the plates in a photo or a camera frame, and reads the plate text.
-- 🎛️ **Only what you need.** Detection and plate reading always run. Colour, make and model, body style and plate
-  country are optional, so each one costs time only when you ask for it.
-- 🔍 **Plates inside vehicles.** Keep every plate, or only the plates that sit inside a detected vehicle.
-- ⚡ **Fast.** The models load once. After that, each call runs on the phone, fast enough for the live camera.
-- 🔒 **Private and offline.** Images never leave the device. There's no server and no network connection to depend on.
-- 🧩 **Easy to integrate.** One AAR on Android or one XCFramework on iOS, with no other dependencies. A small API
-  that you call from Kotlin, Java or Swift.
-- 📱 **Wide device support.** Android 7.0 (API 24) or later, and iOS 16 or later on iPhone and iPad. The Android
-  library also includes x86 and x86_64 for emulators.
 
 ## Sample app
 
