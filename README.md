@@ -23,15 +23,15 @@ sample app, **Vehicle Recognition Demo** (`ALPRDemo.xcodeproj`). Point the camer
 the vehicles and plates the SDK finds.
 
 <p align="center">
-  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/live-camera.gif"><img src="https://raw.githubusercontent.com/QazSmartVision-AI/ALPR-SDK-Android-iOS/9900ad1aa661f11d4927cb2d4149ef09fbe0dd7c/docs/videos/ios-preview.gif" width="640" alt="Live Camera mode detecting vehicles and reading license plates in highway traffic"></a><br>
+  <a href="https://github.com/user-attachments/assets/62a6afdd-3490-4a59-b95b-03ffbf43e574"><img src="https://github.com/user-attachments/assets/62a6afdd-3490-4a59-b95b-03ffbf43e574" width="640" alt="Live Camera mode detecting vehicles and reading license plates in highway traffic"></a><br>
   <em>Recorded in the sample app’s Live Camera mode.</em>
 </p>
 
 <p align="center">
-  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/home.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/home.png" width="24%" alt="ALPR Demo home screen with live camera and gallery options"></a>
-  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/gallery.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/gallery.png" width="24%" alt="Gallery result showing three vehicles and plate 7497"></a>
-  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/settings.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/settings.png" width="24%" alt="Vehicle and plate settings with confidence thresholds"></a>
-  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/quickstart.png"><img src="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/vehicle-sdk/quickstart.png" width="24%" alt="Quickstart guide with Swift integration code"></a><br>
+  <a href="https://github.com/user-attachments/assets/3ea1dfca-6fab-4c61-8358-170954630c66"><img src="https://github.com/user-attachments/assets/3ea1dfca-6fab-4c61-8358-170954630c66" width="24%" alt="ALPR Demo home screen with live camera and gallery options"></a>
+  <a href="https://github.com/user-attachments/assets/7126ef1e-97a5-4157-a2dd-5fd7d959c130"><img src="https://github.com/user-attachments/assets/7126ef1e-97a5-4157-a2dd-5fd7d959c130" width="24%" alt="Gallery result showing three vehicles and plate 7497"></a>
+  <a href="https://github.com/user-attachments/assets/639e7b2e-a6b6-441c-80f9-9356434dc7e5"><img src="https://github.com/user-attachments/assets/639e7b2e-a6b6-441c-80f9-9356434dc7e5" width="24%" alt="Vehicle and plate settings with confidence thresholds"></a>
+  <a href="https://github.com/user-attachments/assets/bbc2896d-34e2-47ff-9ee7-43f50241f29e"><img src="https://github.com/user-attachments/assets/bbc2896d-34e2-47ff-9ee7-43f50241f29e" width="24%" alt="Quickstart guide with Swift integration code"></a><br>
   <em>The sample app’s Home, Gallery, Settings, and Quickstart screens.</em>
 </p>
 
