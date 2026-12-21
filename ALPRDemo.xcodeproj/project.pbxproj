@@ -26,7 +26,7 @@
 		};
 		258B9DF719A06899C34E5117 = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = Frameworks/ALPRSDK;
+			relativePath = .;
 		};
 		2847E0DD8ACA6F549427663C = {
 			isa = PBXBuildFile;

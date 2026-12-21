@@ -18,7 +18,7 @@ Everything runs on the device, with no network connection.
 
 ## Sample app
 
-This repository contains the Vehicle Recognition SDK (`Frameworks/ALPRSDK`, which wraps `ALPRSDK.xcframework`) and one
+This repository contains the Vehicle Recognition SDK (`Package.swift`, which wraps `Frameworks/qsvalpr.xcframework`) and one
 sample app, **ALPR Demo** (`ALPRDemo.xcodeproj`). Point the camera at traffic, or pick a photo, and see
 the vehicles and plates the SDK finds.
 
@@ -58,7 +58,7 @@ xcodebuild -project ALPRDemo.xcodeproj -scheme ALPRDemo -configuration Debug \
 
 ## Using the SDK in the demo
 
-The demo links the local package in `Frameworks/ALPRSDK`, which wraps the XCFramework.
+The demo links the local package in the repository root (`Package.swift`), which wraps the XCFramework.
 
 - **One engine.** `ALPRStore` creates the engine once, and every screen shares it.
 - **Background calls.** Recognition is called from background tasks. The SDK serialises its calls, so the screens can

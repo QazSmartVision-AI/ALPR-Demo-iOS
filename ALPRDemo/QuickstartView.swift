@@ -13,7 +13,7 @@ struct QuickstartView: View {
                         .foregroundStyle(.secondary)
 
                     QuickstartStep(number: 1, title: "Add the framework") {
-                        Text("Drag ALPRSDK.xcframework into the project, or add the local package Frameworks/ALPRSDK. In the app target, set it to Embed & Sign.")
+                        Text("Drag qsvalpr.xcframework into the project, or add this repository as a local package (its Package.swift wraps the framework). In the app target, set it to Embed & Sign.")
                         Text("Add your license to Licenses.plist, under the app's bundle identifier. The SDK checks it when the engine is created.")
                     }
 
