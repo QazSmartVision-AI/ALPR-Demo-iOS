@@ -59,7 +59,15 @@ struct QuickstartView: View {
                         ])
                     }
 
-                    QuickstartStep(number: 6, title: "Troubleshooting") {
+                    QuickstartStep(number: 6, title: "Region") {
+                        Text("Recognize only part of the image. The four values are fractions (0 to 1) of the width and height. A vehicle is kept when it touches the region, and plates are read only from kept vehicles. Leave region out to read the whole image.")
+                        CodeBlock(text: """
+                        let region = AlprRegion(left: 0.2, top: 0.4, right: 0.8, bottom: 1.0)
+                        let result = try alpr.recognize(photo, region: region)
+                        """)
+                    }
+
+                    QuickstartStep(number: 7, title: "Troubleshooting") {
                         BulletList(items: [
                             "Library not loaded at launch: set the framework to Embed & Sign.",
                             "model bundles are missing: rebuild the framework; it must contain the data folder.",
