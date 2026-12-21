@@ -17,6 +17,7 @@ public enum ALPRError : Swift::Error, Foundation::LocalizedError {
   case license(Swift::String)
   case invalidImage
   case invalidThreshold(Swift::String)
+  case invalidRegion(Swift::String)
   case recognitionFailed(Swift::String)
   public var errorDescription: Swift::String? {
     get
@@ -30,11 +31,19 @@ public struct AlprThresholds : Swift::Sendable, Swift::Equatable {
   public static let `default`: ALPRSDK::AlprThresholds
   public static func == (a: ALPRSDK::AlprThresholds, b: ALPRSDK::AlprThresholds) -> Swift::Bool
 }
+public struct AlprRegion : Swift::Sendable, Swift::Equatable {
+  public var left: Swift::Float
+  public var top: Swift::Float
+  public var right: Swift::Float
+  public var bottom: Swift::Float
+  public init(left: Swift::Float, top: Swift::Float, right: Swift::Float, bottom: Swift::Float)
+  public static func == (a: ALPRSDK::AlprRegion, b: ALPRSDK::AlprRegion) -> Swift::Bool
+}
 final public class ALPR : @unchecked Swift::Sendable {
   public init(threads: Swift::Int = 4, license: Swift::String, bundleIdentifier: Swift::String? = Bundle.main.bundleIdentifier) throws
   @objc deinit
-  final public func recognize(_ image: CoreGraphics::CGImage, options: ALPRSDK::AlprOptions = .default, thresholds: ALPRSDK::AlprThresholds = .default) throws -> ALPRSDK::AlprResult
-  final public func recognize(_ photo: UIKit::UIImage, options: ALPRSDK::AlprOptions = .default, thresholds: ALPRSDK::AlprThresholds = .default) throws -> ALPRSDK::AlprResult
+  final public func recognize(_ image: CoreGraphics::CGImage, options: ALPRSDK::AlprOptions = .default, thresholds: ALPRSDK::AlprThresholds = .default, region: ALPRSDK::AlprRegion? = nil) throws -> ALPRSDK::AlprResult
+  final public func recognize(_ photo: UIKit::UIImage, options: ALPRSDK::AlprOptions = .default, thresholds: ALPRSDK::AlprThresholds = .default, region: ALPRSDK::AlprRegion? = nil) throws -> ALPRSDK::AlprResult
 }
 public enum PlateScope : Swift::Sendable {
   case any

@@ -19,7 +19,7 @@ Everything runs on the device, with no network connection.
 ## Sample app
 
 This repository contains the Vehicle Recognition SDK (`Frameworks/ALPRSDK`, which wraps `ALPRSDK.xcframework`) and one
-sample app, **Vehicle Recognition Demo** (`ALPRDemo.xcodeproj`). Point the camera at traffic, or pick a photo, and see
+sample app, **ALPR Demo** (`ALPRDemo.xcodeproj`). Point the camera at traffic, or pick a photo, and see
 the vehicles and plates the SDK finds.
 
 <p align="center">
@@ -53,19 +53,20 @@ From a terminal:
 
 ```sh
 xcodebuild -project ALPRDemo.xcodeproj -scheme ALPRDemo -configuration Debug \
-  -destination 'platform=iOS Simulator,name=iPhone 17e' build CODE_SIGNING_ALLOWED=NO
+  -destination 'platform=iOS Simulator,name=iPhone 17' build CODE_SIGNING_ALLOWED=NO
 ```
 
 ## Using the SDK in the demo
 
 The demo links the local package in `Frameworks/ALPRSDK`, which wraps the XCFramework.
 
-- **One engine.** `ALPRStore` creates the engine once, and every screen shares it. The SDK checks the license when
-  the engine is created. A failed check leaves no engine, so the next call checks again.
+- **One engine.** `ALPRStore` creates the engine once, and every screen shares it.
 - **Background calls.** Recognition is called from background tasks. The SDK serialises its calls, so the screens can
   share one engine.
 - **Settings.** `AppSettings` reads and writes the settings. The live camera reads them on every frame, and the
   gallery reads its photo again when a setting has changed.
+
+For the full API (options, thresholds, regions, results), see the [SDK README](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS#readme).
 
 ## Licenses
 
@@ -85,21 +86,6 @@ with your company name and work email. The sign-in code arrives by email. Then:
 **Perpetual license (paid).** For a license with no expiry date, or for longer terms, email
 [info@qazsmartvision.com](mailto:info@qazsmartvision.com) with your company, the platforms you need, and your bundle
 identifiers. Our team issues the license after payment.
-
-### Licenses in the samples
-
-The demo reads its license in three steps:
-
-1. `ALPRDemo/Licenses.plist` holds one entry per bundle identifier:
-
-   ```xml
-   <key>ai.qazsmartvision.alpr.demo.ios</key>
-   <string>QSVL1.…</string>
-   ```
-
-2. `ALPRStore.license` reads the entry for the app's bundle identifier.
-
-3. `ALPRStore.shared()` passes it to `ALPR(license:)` the first time the engine is needed, on a background task.
 
 ## Support
 

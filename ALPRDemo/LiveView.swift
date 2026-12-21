@@ -187,6 +187,9 @@ final class FrameAnalyzer: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
     private let context = CIContext()
     private var busy = false   // only touched on `queue`
 
+    /// Optional region of the frame: vehicles that touch it are kept, and the rest is skipped. Nil analyses the whole frame.
+    static let region: AlprRegion? = nil
+
     func captureOutput(_ output: AVCaptureOutput, didOutput sampleBuffer: CMSampleBuffer,
                        from connection: AVCaptureConnection) {
         guard !busy, let pixels = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
@@ -199,7 +202,8 @@ final class FrameAnalyzer: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
             let started = Date()
             // Read on every frame, so a change in Settings applies to the next frame.
             let found = try engine.recognize(cgImage, options: AppSettings.options,
-                                             thresholds: AppSettings.thresholds)
+                                             thresholds: AppSettings.thresholds,
+                                             region: FrameAnalyzer.region)
             onResult?(found, Int(Date().timeIntervalSince(started) * 1000))
         } catch {
             onError?(error.localizedDescription)

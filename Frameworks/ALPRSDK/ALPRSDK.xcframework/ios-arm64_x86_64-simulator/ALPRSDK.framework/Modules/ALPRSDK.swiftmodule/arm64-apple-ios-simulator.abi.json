@@ -256,6 +256,59 @@
           },
           {
             "kind": "Var",
+            "name": "invalidRegion",
+            "printedName": "invalidRegion",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ALPRSDK.ALPRError.Type) -> (Swift.String) -> ALPRSDK.ALPRError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ALPRSDK.ALPRError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALPRError",
+                        "printedName": "ALPRSDK.ALPRError",
+                        "usr": "s:7ALPRSDK9ALPRErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ALPRSDK.ALPRError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALPRError",
+                        "printedName": "ALPRSDK.ALPRError",
+                        "usr": "s:7ALPRSDK9ALPRErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7ALPRSDK9ALPRErrorO13invalidRegionyACSScACmF",
+            "mangledName": "$s7ALPRSDK9ALPRErrorO13invalidRegionyACSScACmF",
+            "moduleName": "ALPRSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "recognitionFailed",
             "printedName": "recognitionFailed",
             "children": [
@@ -847,6 +900,475 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "AlprRegion",
+        "printedName": "AlprRegion",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "left",
+            "printedName": "left",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7ALPRSDK10AlprRegionV4leftSfvp",
+            "mangledName": "$s7ALPRSDK10AlprRegionV4leftSfvp",
+            "moduleName": "ALPRSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV4leftSfvg",
+                "mangledName": "$s7ALPRSDK10AlprRegionV4leftSfvg",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV4leftSfvs",
+                "mangledName": "$s7ALPRSDK10AlprRegionV4leftSfvs",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV4leftSfvM",
+                "mangledName": "$s7ALPRSDK10AlprRegionV4leftSfvM",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "top",
+            "printedName": "top",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7ALPRSDK10AlprRegionV3topSfvp",
+            "mangledName": "$s7ALPRSDK10AlprRegionV3topSfvp",
+            "moduleName": "ALPRSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV3topSfvg",
+                "mangledName": "$s7ALPRSDK10AlprRegionV3topSfvg",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV3topSfvs",
+                "mangledName": "$s7ALPRSDK10AlprRegionV3topSfvs",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV3topSfvM",
+                "mangledName": "$s7ALPRSDK10AlprRegionV3topSfvM",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "right",
+            "printedName": "right",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7ALPRSDK10AlprRegionV5rightSfvp",
+            "mangledName": "$s7ALPRSDK10AlprRegionV5rightSfvp",
+            "moduleName": "ALPRSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV5rightSfvg",
+                "mangledName": "$s7ALPRSDK10AlprRegionV5rightSfvg",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV5rightSfvs",
+                "mangledName": "$s7ALPRSDK10AlprRegionV5rightSfvs",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV5rightSfvM",
+                "mangledName": "$s7ALPRSDK10AlprRegionV5rightSfvM",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bottom",
+            "printedName": "bottom",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7ALPRSDK10AlprRegionV6bottomSfvp",
+            "mangledName": "$s7ALPRSDK10AlprRegionV6bottomSfvp",
+            "moduleName": "ALPRSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV6bottomSfvg",
+                "mangledName": "$s7ALPRSDK10AlprRegionV6bottomSfvg",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV6bottomSfvs",
+                "mangledName": "$s7ALPRSDK10AlprRegionV6bottomSfvs",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7ALPRSDK10AlprRegionV6bottomSfvM",
+                "mangledName": "$s7ALPRSDK10AlprRegionV6bottomSfvM",
+                "moduleName": "ALPRSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(left:top:right:bottom:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AlprRegion",
+                "printedName": "ALPRSDK.AlprRegion",
+                "usr": "s:7ALPRSDK10AlprRegionV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7ALPRSDK10AlprRegionV4left3top5right6bottomACSf_S3ftcfc",
+            "mangledName": "$s7ALPRSDK10AlprRegionV4left3top5right6bottomACSf_S3ftcfc",
+            "moduleName": "ALPRSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AlprRegion",
+                "printedName": "ALPRSDK.AlprRegion",
+                "usr": "s:7ALPRSDK10AlprRegionV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AlprRegion",
+                "printedName": "ALPRSDK.AlprRegion",
+                "usr": "s:7ALPRSDK10AlprRegionV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7ALPRSDK10AlprRegionV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7ALPRSDK10AlprRegionV2eeoiySbAC_ACtFZ",
+            "moduleName": "ALPRSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7ALPRSDK10AlprRegionV",
+        "mangledName": "$s7ALPRSDK10AlprRegionV",
+        "moduleName": "ALPRSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "ALPR",
         "printedName": "ALPR",
         "children": [
@@ -904,7 +1426,7 @@
           {
             "kind": "Function",
             "name": "recognize",
-            "printedName": "recognize(_:options:thresholds:)",
+            "printedName": "recognize(_:options:thresholds:region:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -931,11 +1453,26 @@
                 "printedName": "ALPRSDK.AlprThresholds",
                 "hasDefaultArg": true,
                 "usr": "s:7ALPRSDK14AlprThresholdsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ALPRSDK.AlprRegion?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AlprRegion",
+                    "printedName": "ALPRSDK.AlprRegion",
+                    "usr": "s:7ALPRSDK10AlprRegionV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7ALPRSDK4ALPRC9recognize_7options10thresholdsAA10AlprResultVSo10CGImageRefa_AA0F7OptionsVAA0F10ThresholdsVtKF",
-            "mangledName": "$s7ALPRSDK4ALPRC9recognize_7options10thresholdsAA10AlprResultVSo10CGImageRefa_AA0F7OptionsVAA0F10ThresholdsVtKF",
+            "usr": "s:7ALPRSDK4ALPRC9recognize_7options10thresholds6regionAA10AlprResultVSo10CGImageRefa_AA0G7OptionsVAA0G10ThresholdsVAA0G6RegionVSgtKF",
+            "mangledName": "$s7ALPRSDK4ALPRC9recognize_7options10thresholds6regionAA10AlprResultVSo10CGImageRefa_AA0G7OptionsVAA0G10ThresholdsVAA0G6RegionVSgtKF",
             "moduleName": "ALPRSDK",
             "declAttributes": [
               "Final",
@@ -948,7 +1485,7 @@
           {
             "kind": "Function",
             "name": "recognize",
-            "printedName": "recognize(_:options:thresholds:)",
+            "printedName": "recognize(_:options:thresholds:region:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -975,11 +1512,26 @@
                 "printedName": "ALPRSDK.AlprThresholds",
                 "hasDefaultArg": true,
                 "usr": "s:7ALPRSDK14AlprThresholdsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ALPRSDK.AlprRegion?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AlprRegion",
+                    "printedName": "ALPRSDK.AlprRegion",
+                    "usr": "s:7ALPRSDK10AlprRegionV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7ALPRSDK4ALPRC9recognize_7options10thresholdsAA10AlprResultVSo7UIImageC_AA0F7OptionsVAA0F10ThresholdsVtKF",
-            "mangledName": "$s7ALPRSDK4ALPRC9recognize_7options10thresholdsAA10AlprResultVSo7UIImageC_AA0F7OptionsVAA0F10ThresholdsVtKF",
+            "usr": "s:7ALPRSDK4ALPRC9recognize_7options10thresholds6regionAA10AlprResultVSo7UIImageC_AA0G7OptionsVAA0G10ThresholdsVAA0G6RegionVSgtKF",
+            "mangledName": "$s7ALPRSDK4ALPRC9recognize_7options10thresholds6regionAA10AlprResultVSo7UIImageC_AA0G7OptionsVAA0G10ThresholdsVAA0G6RegionVSgtKF",
             "moduleName": "ALPRSDK",
             "declAttributes": [
               "Final",
@@ -4147,28 +4699,28 @@
     {
       "filePath": "\/Users\/tom\/Documents\/QSV\/AlprSDK-iOS\/Sources\/ALPRSDK\/ALPR.swift",
       "kind": "FloatLiteral",
-      "offset": 1473,
+      "offset": 1653,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/tom\/Documents\/QSV\/AlprSDK-iOS\/Sources\/ALPRSDK\/ALPR.swift",
       "kind": "FloatLiteral",
-      "offset": 1491,
+      "offset": 1671,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/tom\/Documents\/QSV\/AlprSDK-iOS\/Sources\/ALPRSDK\/ALPR.swift",
       "kind": "FloatLiteral",
-      "offset": 1526,
+      "offset": 1706,
       "length": 3,
       "value": "0.1"
     },
     {
       "filePath": "\/Users\/tom\/Documents\/QSV\/AlprSDK-iOS\/Sources\/ALPRSDK\/ALPR.swift",
       "kind": "IntegerLiteral",
-      "offset": 3468,
+      "offset": 4658,
       "length": 1,
       "value": "4"
     },
